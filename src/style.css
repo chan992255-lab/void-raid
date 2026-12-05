@@ -92,7 +92,7 @@ button { font-family: var(--sans); cursor: pointer; border: 0; background: none;
 .weapon-name { font-size: 11px; color: var(--muted); letter-spacing: 0.08em; }
 .ammo { font-family: var(--mono); font-size: 26px; line-height: 1.1; color: var(--text); }
 .ammo .slash { color: var(--muted); font-size: 16px; margin: 0 3px; }
-.ammo .res { color: var(--muted); font-size: 14px; font-family: var(--sans); }
+.ammo .res { color: var(--muted); font-size: 11px; font-family: var(--mono); letter-spacing: 0.08em; }
 .reload-bar { height: 3px; background: rgba(255, 255, 255, 0.08); margin: 4px 0 5px; overflow: hidden; }
 .reload-bar > div { height: 100%; width: 0%; background: var(--cyan); box-shadow: 0 0 8px var(--cyan); }
 .module-line { font-size: 9px; color: var(--cyan-dim); letter-spacing: 0.04em; }

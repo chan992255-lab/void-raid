@@ -670,7 +670,7 @@ export class UI {
       card.className = 'tut-card';
       wrap.appendChild(card);
     }
-    card.innerHTML = `<div class="k">FIRST DEPLOY · ${step}</div><div class="t">${text}</div><div class="n">설정에서 언제든 조작 안내를 볼 수 있습니다 (Esc)</div>`;
+    card.innerHTML = `<div class="k">FIRST DEPLOY</div><div class="t">${text}</div><div class="n">설정에서 언제든 조작 안내를 볼 수 있습니다 (Esc)</div>`;
     clearTimeout(this.tutT);
     this.tutT = setTimeout(() => { if (card) card.remove(); }, 8000);
   }
