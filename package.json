@@ -1,0 +1,15 @@
+{
+  "name": "void-raid",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "VOID RAID — 2D top-down space tactical extraction shooter",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173 --host"
+  },
+  "devDependencies": {
+    "vite": "^5.4.8"
+  }
+}

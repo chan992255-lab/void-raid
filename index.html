@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#05070e" />
+    <meta name="description" content="VOID RAID — 폐기된 정거장에서 물자를 회수하고 살아서 탈출하는 2D 탑다운 우주 전술 슈팅" />
+    <title>VOID RAID — 우주 잔해 지대</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305070e'/%3E%3Cpath d='M32 9 51 46 32 38 13 46Z' fill='%2357e6ff'/%3E%3Ccircle cx='32' cy='35' r='4' fill='%23ffb347'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game"></canvas>
+
+      <!-- in-mission HUD -->
+      <div id="hud" class="hidden">
+        <div class="hud-top">
+          <div class="hud-left">
+            <div class="hull-wrap">
+              <div class="hud-label">HULL</div>
+              <div class="bar hull"><div class="bar-fill" id="hullFill"></div><span id="hullText">100</span></div>
+            </div>
+            <div class="sub-row">
+              <span class="chip" id="zoneChip">외곽 잔해 지대</span>
+              <span class="chip ghost" id="threatChip">위협 낮음</span>
+            </div>
+          </div>
+          <div class="hud-center">
+            <div class="timer" id="missionTimer">00:00</div>
+            <div class="objective-mini" id="objectiveMini">작전 목표</div>
+          </div>
+          <div class="hud-right">
+            <div class="credits-mini" id="cargoChip">화물 0/12</div>
+            <button id="pauseBtn" class="icon-btn" aria-label="일시정지">II</button>
+          </div>
+        </div>
+
+        <div class="minimap-box">
+          <canvas id="minimap" width="440" height="334"></canvas>
+          <div class="minimap-legend">
+            <span><i class="dot ply"></i>나</span>
+            <span><i class="dot exA"></i>탈출 A</span>
+            <span><i class="dot exB"></i>탈출 B</span>
+          </div>
+        </div>
+
+        <div class="weapon-box">
+          <div class="weapon-name" id="weaponName">기관포</div>
+          <div class="ammo"><span id="ammoMag">32</span><span class="slash">/</span><span class="res">∞</span></div>
+          <div class="reload-bar"><div id="reloadFill"></div></div>
+          <div class="module-line" id="moduleLine">모듈 없음</div>
+        </div>
+
+        <div class="skill-stack">
+          <div class="skill" id="dashSkill">
+            <div class="skill-key">SPACE</div>
+            <div class="skill-name">대시</div>
+            <div class="skill-charges" id="dashCharges"></div>
+          </div>
+          <div class="skill" id="empSkill">
+            <div class="skill-key">Q</div>
+            <div class="skill-name">EMP</div>
+            <div class="skill-cd" id="empCd"></div>
+          </div>
+        </div>
+
+        <div class="interact-prompt hidden" id="interactPrompt">
+          <div class="ip-key">E</div>
+          <div class="ip-body">
+            <div class="ip-title" id="ipTitle">수색</div>
+            <div class="ip-bar"><div id="ipFill"></div></div>
+          </div>
+        </div>
+
+        <div class="log" id="eventLog"></div>
+
+        <div class="toast-wrap" id="toastWrap"></div>
+
+        <!-- touch controls -->
+        <div id="touchLayer" class="hidden">
+          <div id="stickZone">
+            <div class="stick-base"><div class="stick-knob" id="stickKnob"></div></div>
+          </div>
+          <div id="aimZone"><div class="aim-ring" id="aimRing"></div></div>
+          <div class="touch-buttons">
+            <button class="tbtn tbtn-dash" id="btnDash">대시</button>
+            <button class="tbtn tbtn-emp" id="btnEmp">EMP</button>
+            <button class="tbtn tbtn-reload" id="btnReload">재장전</button>
+            <button class="tbtn tbtn-med" id="btnMed">의료</button>
+            <button class="tbtn tbtn-interact hidden" id="btnInteract">E</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- screens -->
+      <div id="screen"></div>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
