@@ -156,7 +156,7 @@ export class Renderer {
     }
 
     // zone labels
-    g.font = '600 22px Oxanium, monospace';
+    g.font = "600 22px 'Exo 2', monospace";
     g.textAlign = 'center';
     for (const k of Object.keys(ZONES)) {
       const zid = world.zoneId[k];
@@ -272,10 +272,10 @@ export class Renderer {
       }
       ctx.rotate(-this.time * 0.7);
       ctx.fillStyle = col;
-      ctx.font = '700 26px Oxanium, monospace';
+      ctx.font = "700 26px \'Exo 2\', monospace";
       ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       ctx.fillText(ex.id, 0, 1);
-      ctx.font = '500 11px Oxanium, monospace';
+      ctx.font = "500 11px \'Exo 2\', monospace";
       ctx.fillStyle = 'rgba(220,240,255,0.7)';
       ctx.fillText(locked ? '잠김' : '탈출', 0, 58);
       ctx.restore();
@@ -340,7 +340,7 @@ export class Renderer {
       ctx.fillStyle = st.used ? '#5c6f6f' : '#57f2a8';
       ctx.fillRect(-4, -14, 8, 28);
       ctx.fillRect(-14, -4, 28, 8);
-      ctx.font = '500 10px Oxanium, monospace';
+      ctx.font = "500 10px \'Exo 2\', monospace";
       ctx.textAlign = 'center';
       ctx.fillStyle = 'rgba(200,255,230,0.7)';
       ctx.fillText(st.used ? '사용 완료' : st.name, 0, 50);
@@ -527,7 +527,7 @@ export class Renderer {
         ctx.fillRect(e.x - w2 / 2, e.y - e.r - 20, w2, 5);
         ctx.fillStyle = '#ff5f9e';
         ctx.fillRect(e.x - w2 / 2, e.y - e.r - 20, w2 * clamp(e.hp / e.maxHp, 0, 1), 5);
-        ctx.font = '600 10px Oxanium, monospace';
+        ctx.font = "600 10px \'Exo 2\', monospace";
         ctx.fillStyle = '#ff9ec4';
         ctx.textAlign = 'center';
         ctx.fillText('수호자', e.x, e.y - e.r - 27);
@@ -580,7 +580,7 @@ export class Renderer {
     ctx.fillRect(b.x - w2 / 2, barY, w2, 8);
     ctx.fillStyle = b.phase2 ? '#ff5f9e' : '#b48bff';
     ctx.fillRect(b.x - w2 / 2, barY, w2 * clamp(b.hp / b.maxHp, 0, 1), 8);
-    ctx.font = '600 11px Oxanium, monospace';
+    ctx.font = "600 11px \'Exo 2\', monospace";
     ctx.fillStyle = '#d9c4ff';
     ctx.textAlign = 'center';
     const label = b.awake ? '전력로 코어' : '전력로 코어 (대기)';
@@ -761,7 +761,7 @@ export class Renderer {
   drawTexts(ctx, game) {
     ctx.save();
     ctx.textAlign = 'center';
-    ctx.font = '700 13px Oxanium, monospace';
+    ctx.font = "700 13px \'Exo 2\', monospace";
     for (const t of game.texts) {
       ctx.globalAlpha = clamp(t.life / t.max, 0, 1);
       ctx.fillStyle = t.color || '#ffd98a';
@@ -926,7 +926,7 @@ export class Renderer {
       ctx.beginPath(); ctx.arc(xx, yy, 4.4, 0, TAU); ctx.fill();
       ctx.shadowBlur = 0;
       ctx.fillStyle = '#04120c';
-      ctx.font = '700 7px Oxanium, monospace';
+      ctx.font = "700 7px \'Exo 2\', monospace";
       ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       ctx.fillText(ex.id, xx, yy + 0.5);
     }

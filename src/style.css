@@ -13,7 +13,7 @@
   --violet: #b48bff;
   --text: #dbe8f6;
   --muted: #8399b3;
-  --mono: 'Oxanium', 'Noto Sans KR', system-ui, sans-serif;
+  --mono: 'Exo 2', 'Noto Sans KR', system-ui, sans-serif;
   --sans: 'Noto Sans KR', system-ui, -apple-system, sans-serif;
 }
 
@@ -180,7 +180,7 @@ button { font-family: var(--sans); cursor: pointer; border: 0; background: none;
   background-size: 48px 48px;
   mask-image: radial-gradient(ellipse at 30% 20%, #000 20%, transparent 75%);
 }
-.hangar-inner { position: relative; max-width: 1180px; margin: 0 auto; padding: 22px 20px 170px; }
+.hangar-inner { position: relative; max-width: 1180px; margin: 0 auto; padding: 22px 20px 210px; }
 .hangar-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
 .brand { display: flex; align-items: center; gap: 12px; }
 .brand-mark { width: 42px; height: 42px; }
@@ -337,7 +337,7 @@ button { font-family: var(--sans); cursor: pointer; border: 0; background: none;
   .log div { font-size: 9px; }
   .interact-prompt { bottom: 132px; }
   .brand h1 { font-size: 19px; }
-  .hangar-inner { padding: 16px 12px 180px; }
+  .hangar-inner { padding: 16px 12px 215px; }
   .ship-view { height: 150px; }
   .weapon-box { display: block; }
   .hud-right .credits-mini { font-size: 9px; padding: 3px 5px; }
