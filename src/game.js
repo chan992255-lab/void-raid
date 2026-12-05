@@ -571,7 +571,7 @@ export class Game {
     if (this.pendingChoice) return;
     p.hull -= n;
     p.hitFlash = 0.35;
-    p.invuln = 0.45;
+    p.invuln = 0.55;
     this.camera.shake = Math.max(this.camera.shake, 6);
     this.audio.play('hurt');
     this.hitStop = 0.035;

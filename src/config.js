@@ -104,18 +104,18 @@ export const ZONES = {
 
 export const ENEMIES = {
   chaser: {
-    id: 'chaser', name: '추격 드론', hp: 36, radius: 15, speed: 158, accel: 520,
-    damage: 12, attackRange: 46, telegraph: 0.42, attackCd: 1.1, vision: 560, hearing: 470,
+    id: 'chaser', name: '추격 드론', hp: 36, radius: 15, speed: 150, accel: 520,
+    damage: 10, attackRange: 46, telegraph: 0.44, attackCd: 1.3, vision: 520, hearing: 440,
     color: '#ff6b7a', score: 12,
   },
   sniper: {
     id: 'sniper', name: '저격 드론', hp: 28, radius: 15, speed: 96, accel: 300,
-    damage: 18, keepRange: 410, vision: 760, telegraph: 1.15, attackCd: 2.2, bulletSpeed: 780,
+    damage: 15, keepRange: 410, vision: 700, telegraph: 1.15, attackCd: 2.4, bulletSpeed: 780,
     color: '#ffa06b', score: 18,
   },
   shield: {
     id: 'shield', name: '방패 함선', hp: 132, radius: 23, speed: 74, accel: 220,
-    damage: 9, attackRange: 330, attackCd: 1.75, bulletSpeed: 540, vision: 620,
+    damage: 8, attackRange: 330, attackCd: 1.8, bulletSpeed: 540, vision: 620,
     shieldArc: 1.9, shieldReduce: 0.86, color: '#ffc46b', score: 30,
   },
   support: {
@@ -124,7 +124,7 @@ export const ENEMIES = {
   },
   elite: {
     id: 'elite', name: '수호자', hp: 460, radius: 30, speed: 108, accel: 320,
-    damage: 20, attackRange: 84, attackCd: 1.4, vision: 760, color: '#ff5f9e', score: 120,
+    damage: 18, attackRange: 84, attackCd: 1.4, vision: 760, color: '#ff5f9e', score: 120,
   },
   boss: {
     id: 'boss', name: '전력로 코어', hp: 1500, radius: 62, speed: 0, accel: 0,
@@ -146,7 +146,7 @@ export const SHIP = {
   empCooldown: 12,
   empRadius: 300,
   empStun: 2.4,
-  interactRange: 62,
+  interactRange: 82,
 };
 
 export const CARGO_SLOTS = 12;

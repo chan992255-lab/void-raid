@@ -199,8 +199,9 @@ export class Renderer {
     this.bake(game.world);
     const cam = this.cameraFor(game);
     game.viewZoom = cam.zoom;
-    const shakeX = (Math.random() - 0.5) * game.camera.shake;
-    const shakeY = (Math.random() - 0.5) * game.camera.shake;
+    const shakeAmt = game.save && game.save.data.settings.shake ? game.camera.shake : 0;
+    const shakeX = (Math.random() - 0.5) * shakeAmt;
+    const shakeY = (Math.random() - 0.5) * shakeAmt;
     const camX = cam.x + shakeX, camY = cam.y + shakeY;
 
     const sx = (camX - w / 2 / cam.zoom) * 1;
